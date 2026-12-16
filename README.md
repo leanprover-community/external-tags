@@ -107,3 +107,9 @@ local review tool, or the upstream API clients doesn't add review burden
 to Mathlib. The mathlib4 surface is the dump script, the `post_steps`
 emit step in `build_template.yml`, and the `crossref_review.yml`
 workflow_run shim — together a few hundred lines.
+
+## Lean toolchain
+
+This repository tracks every Lean release candidate and stable release; the current
+version is in [`lean-toolchain`](lean-toolchain). It is kept current by an AI agent, see
+[kim-em/toolchain-bumps](https://github.com/kim-em/toolchain-bumps).
